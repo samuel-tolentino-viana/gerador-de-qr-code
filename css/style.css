@@ -72,6 +72,7 @@ section p {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-flow: column wrap;
     opacity: 0;
     transition: 0.5s;
 }
@@ -82,9 +83,15 @@ section.ativo #qr-code {
     opacity: 1;
     border: 1px solid rgba(128, 128, 128, 0.492);
     border-radius: 6px;
+    padding: 12px;
+    gap: 24px;
 }
 
 img {
+    display: none;
+}
+
+a {
     display: none;
 }
 
@@ -95,4 +102,13 @@ section.ativo img {
     user-select: none;
     -webkit-user-drag: none;
     -webkit-touch-callout: none;
+}
+
+section.ativo a {
+    display: inline;
+    text-decoration: none;
+    color: blue;
+    background-color: #ddd;
+    padding: 6px;
+    border-radius: 6px;
 }
