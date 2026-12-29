@@ -34,7 +34,7 @@ O projeto foi desenvolvido com foco na prática de JavaScript, manipulação do 
 
 💻 [Ver código](https://github.com/samuel-tolentino-viana/gerador-de-qr-code)
 
-[API](https://goqr.me/api/)
+🔌 [API](https://goqr.me/api/)
 
 ## Objetivo
 
